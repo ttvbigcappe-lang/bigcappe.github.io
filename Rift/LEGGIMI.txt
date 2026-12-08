@@ -1,0 +1,31 @@
+RIFTBOUND DUEL - versione installabile (PWA)
+
+COSA CONTIENE
+- index.html            il gioco (un solo file, con il database carte incorporato)
+- manifest.webmanifest, sw.js, icone: servono per installarlo come app e usarlo anche offline
+
+COME USARLO SUL TELEFONO (serve un indirizzo web, anche gratuito)
+1) Carica la cartella su un hosting statico, per esempio:
+   - GitHub Pages (crea un repository, carica i file, attiva Pages), oppure
+   - Netlify Drop (trascina la cartella su app.netlify.com/drop), oppure
+   - un tuo server web qualsiasi.
+2) Apri l'indirizzo dal telefono:
+   - Android (Chrome): menu ⋮ > "Installa app" / "Aggiungi a schermata Home"
+   - iPhone (Safari): Condividi > "Aggiungi alla schermata Home"
+3) Dopo il primo caricamento il gioco funziona anche offline.
+
+IMMAGINI DELLE CARTE
+- Le immagini sono caricate dal sito ufficiale quando sei online e salvate in cache
+  man mano che le vedi (poi restano disponibili offline).
+- Se un'immagine non si carica, la carta compare come riquadro con il testo.
+- Dal menu puoi disattivare le immagini ("Immagini: ON/OFF").
+
+APRIRE IL FILE DIRETTAMENTE (senza hosting)
+- Puoi anche aprire index.html dal telefono o dal computer: il gioco funziona,
+  ma non si installa come app e la cache offline non e' attiva.
+
+NOTE
+- Carte, testi e immagini appartengono a Riot Games. Questo e' un progetto non ufficiale,
+  non affiliato a Riot Games, per uso personale e non commerciale.
+- Gli effetti non automatizzati sono segnati con il simbolo ⚠: si applicano a mano con
+  gli "Strumenti manuali".
